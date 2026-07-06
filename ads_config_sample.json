@@ -1,0 +1,80 @@
+{
+  "ads_enable": true,
+  "interstitial_distance_time": 20,
+  "app_open_distance_time": 30,
+  "ad_groups": {
+    "banner_test": {
+      "type": "BANNER",
+      "enabled": true,
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/6300978111",
+          "name": "banner_test_unit"
+        }
+      ]
+    },
+    "native_test": {
+      "type": "NATIVE",
+      "enabled": true,
+      "layout_type": "DEFAULT",
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/2247696110",
+          "name": "native_test_unit"
+        }
+      ]
+    },
+    "native_colab_test": {
+      "type": "NATIVE",
+      "enabled": true,
+      "layout_type": "COLAB",
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/2247696110",
+          "name": "native_colab_test_unit"
+        }
+      ]
+    },
+    "native_obd_test": {
+      "type": "NATIVE",
+      "enabled": true,
+      "layout_type": "OBD_FULL",
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/2247696110",
+          "name": "native_obd_test_unit"
+        }
+      ]
+    },
+    "inter_test": {
+      "type": "INTERSTITIAL",
+      "enabled": true,
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/1033173712",
+          "name": "inter_test_unit"
+        }
+      ]
+    },
+    "rewarded_test": {
+      "type": "REWARDED",
+      "enabled": true,
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/5224354917",
+          "name": "rewarded_test_unit"
+        }
+      ]
+    },
+    "app_open_test": {
+      "type": "APP_OPEN",
+      "enabled": true,
+      "ad_units": [
+        {
+          "id": "ca-app-pub-3940256099942544/9257395921",
+          "name": "app_open_test_unit"
+        }
+      ]
+    }
+  }
+}

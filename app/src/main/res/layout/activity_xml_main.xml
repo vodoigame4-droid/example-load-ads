@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Classic XML Ads Demo"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 1. Interstitial Ads Section -->
+        <Button
+            android:id="@+id/btnShowInterAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Load &amp; Show Interstitial Ad"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 2. Rewarded Ads Section -->
+        <Button
+            android:id="@+id/btnShowRewardedAd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Load &amp; Show Rewarded Ad"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 3. Custom Auto-Loading Native View -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Native Ad (Auto-loading custom view):"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.tomo.monetization.widget.MonetizationNativeView
+            android:id="@+id/customNativeAdView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 4. Custom Auto-Loading Banner View -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Banner Ad (Auto-loading custom view):"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <com.tomo.monetization.widget.MonetizationBannerView
+            android:id="@+id/customBannerAdView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+    </LinearLayout>
+</ScrollView>

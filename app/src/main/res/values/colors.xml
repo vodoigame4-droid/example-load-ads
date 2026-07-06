@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Override library colors -->
+    <color name="colorAds">#FF9800</color> <!-- Orange -->
+    <color name="colorAdsPressed">#E65100</color> <!-- Dark Orange -->
+    <color name="colorAdsDisabled">#FFE0B2</color> <!-- Light Orange -->
+    <color name="colorTxtHeading">#004D40</color> <!-- Teal -->
+    <color name="colorBgLoadingAd">#E0F2F1</color> <!-- Light Teal Dialog Background -->
+    <color name="colorTxtLoadingAd">#004D40</color> <!-- Dark Teal Dialog Text -->
+</resources>

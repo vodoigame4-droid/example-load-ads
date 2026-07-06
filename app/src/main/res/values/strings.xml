@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Override library strings -->
+    <string name="monetization_ad_label">QC</string>
+    <string name="monetization_loading_ads">Đang tải quảng cáo...</string>
+</resources>
